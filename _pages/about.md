@@ -42,4 +42,3 @@ I am trained in human geography which fosters an interdisciplinary but critical 
 </div>
 
 
-</style>
